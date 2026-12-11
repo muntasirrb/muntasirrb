@@ -10,7 +10,6 @@
 - 🔭 I'm currently working on **Multi-Modal Deep Learning, Medical Imaging, Federated Learning, Explainable AI, Foundation & Large Language Models, and Computational Social Science**.
 - 🎓 I'm pursuing an **M.Sc. in CSE at BRAC University**, with a thesis on *Multitask Learning for Neurodegenerative Diseases*.
 - 🧑‍💻 Explore my publications and projects on my [**Personal Website**](https://muntasirrb.github.io/).
-- 🏆 Winner of the **Research Quality Journal Publication Award 2025** at BRAC University.
 - 📫 How to reach me: [**abm.muntasir@bracu.ac.bd**](mailto:abm.muntasir@bracu.ac.bd)
 
 ---
